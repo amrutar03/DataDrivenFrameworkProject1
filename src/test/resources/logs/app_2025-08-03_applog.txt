@@ -1,0 +1,137 @@
+DEBUG   2025-08-03 20:01:44,510 [main] com.w2a.base.TestBase - Config File Loaded
+INFO    2025-08-03 20:01:44,511 [main] com.w2a.base.TestBase - Info log example
+TRACE   2025-08-03 20:01:44,511 [main] com.w2a.base.TestBase - Trace log example
+WARN    2025-08-03 20:01:44,511 [main] com.w2a.base.TestBase - Warning log example
+ERROR   2025-08-03 20:01:44,511 [main] com.w2a.base.TestBase - Error log example
+FATAL   2025-08-03 20:01:44,512 [main] com.w2a.base.TestBase - Fatal log example
+DEBUG   2025-08-03 20:01:44,512 [main] com.w2a.base.TestBase - Config File Loaded
+DEBUG   2025-08-03 20:01:44,513 [main] com.w2a.base.TestBase - OR File Loaded
+DEBUG   2025-08-03 20:01:49,524 [main] com.w2a.base.TestBase - Chrome Launched
+DEBUG   2025-08-03 20:01:49,756 [main] com.w2a.base.TestBase - Navigated To::https://www.way2automation.com/angularjs-protractor/banking/#/login
+DEBUG   2025-08-03 20:01:51,818 [main] com.w2a.base.TestBase - Inside LOGIN TEST .....
+DEBUG   2025-08-03 20:01:52,173 [main] com.w2a.base.TestBase -  LOGIN TEST Succesfully  .....
+DEBUG   2025-08-03 20:01:52,737 [main] com.w2a.base.TestBase - Typing in element: firstName_CSS entered value as: Ram
+DEBUG   2025-08-03 20:01:52,910 [main] com.w2a.base.TestBase - Typing in element: lastName_XPATH entered value as: Sham
+DEBUG   2025-08-03 20:01:53,078 [main] com.w2a.base.TestBase - Typing in element: pinCode_XPATH entered value as: d23f
+DEBUG   2025-08-03 20:02:05,687 [main] com.w2a.base.TestBase - Typing in element: firstName_CSS entered value as: Shiv
+DEBUG   2025-08-03 20:02:05,859 [main] com.w2a.base.TestBase - Typing in element: lastName_XPATH entered value as: Ekat
+DEBUG   2025-08-03 20:02:06,036 [main] com.w2a.base.TestBase - Typing in element: pinCode_XPATH entered value as: d67o
+DEBUG   2025-08-03 20:02:18,507 [main] com.w2a.base.TestBase - Typing in element: firstName_CSS entered value as: Geeta
+DEBUG   2025-08-03 20:02:18,686 [main] com.w2a.base.TestBase - Typing in element: lastName_XPATH entered value as: pai
+DEBUG   2025-08-03 20:02:18,875 [main] com.w2a.base.TestBase - Typing in element: pinCode_XPATH entered value as: M19SS
+DEBUG   2025-08-03 20:02:31,370 [main] com.w2a.base.TestBase - Typing in element: firstName_CSS entered value as: lakhan
+DEBUG   2025-08-03 20:02:31,553 [main] com.w2a.base.TestBase - Typing in element: lastName_XPATH entered value as: kai
+DEBUG   2025-08-03 20:02:31,750 [main] com.w2a.base.TestBase - Typing in element: pinCode_XPATH entered value as: KK33
+DEBUG   2025-08-03 20:02:44,293 [main] com.w2a.base.TestBase - TEST Execution Completed.....
+DEBUG   2025-08-03 20:02:44,341 [main] freemarker.cache - Couldn't find template in cache for "spark/spark.spa.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,342 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/spark.spa_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,343 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/spark.spa_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,348 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/spark.spa.ftl"): Found
+DEBUG   2025-08-03 20:02:44,349 [main] freemarker.cache - Loading template for "spark/spark.spa.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/spark.spa.ftl"
+DEBUG   2025-08-03 20:02:44,504 [main] freemarker.cache - Couldn't find template in cache for "commons/commons-variables.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,505 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-variables_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,505 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-variables_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,506 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-variables.ftl"): Found
+DEBUG   2025-08-03 20:02:44,507 [main] freemarker.cache - Loading template for "commons/commons-variables.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/commons/commons-variables.ftl"
+DEBUG   2025-08-03 20:02:44,934 [main] freemarker.cache - Couldn't find template in cache for "commons/commons-macros.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,935 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-macros_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,936 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-macros_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,937 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-macros.ftl"): Found
+DEBUG   2025-08-03 20:02:44,937 [main] freemarker.cache - Loading template for "commons/commons-macros.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/commons/commons-macros.ftl"
+DEBUG   2025-08-03 20:02:44,955 [main] freemarker.cache - Couldn't find template in cache for "spark/macros/attributes.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,956 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/attributes_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,957 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/attributes_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,958 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/attributes.ftl"): Found
+DEBUG   2025-08-03 20:02:44,958 [main] freemarker.cache - Loading template for "spark/macros/attributes.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/macros/attributes.ftl"
+DEBUG   2025-08-03 20:02:44,965 [main] freemarker.cache - Couldn't find template in cache for "spark/macros/log.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,966 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/log_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,966 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/log_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,967 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/log.ftl"): Found
+DEBUG   2025-08-03 20:02:44,967 [main] freemarker.cache - Loading template for "spark/macros/log.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/macros/log.ftl"
+DEBUG   2025-08-03 20:02:44,970 [main] freemarker.cache - Couldn't find template in cache for "spark/macros/recurse_nodes.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,970 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/recurse_nodes_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,971 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/recurse_nodes_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,971 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/recurse_nodes.ftl"): Found
+DEBUG   2025-08-03 20:02:44,972 [main] freemarker.cache - Loading template for "spark/macros/recurse_nodes.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/macros/recurse_nodes.ftl"
+DEBUG   2025-08-03 20:02:44,976 [main] freemarker.cache - "spark/macros/log.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:44,976 [main] freemarker.cache - Couldn't find template in cache for "spark/macros/attr-common.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,980 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/attr-common_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,981 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/attr-common_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,982 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/macros/attr-common.ftl"): Found
+DEBUG   2025-08-03 20:02:44,982 [main] freemarker.cache - Loading template for "spark/macros/attr-common.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/macros/attr-common.ftl"
+DEBUG   2025-08-03 20:02:44,992 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/head.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:44,993 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/head_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,999 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/head_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:44,999 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/head.ftl"): Found
+DEBUG   2025-08-03 20:02:45,000 [main] freemarker.cache - Loading template for "spark/partials/head.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/head.ftl"
+DEBUG   2025-08-03 20:02:45,005 [main] freemarker.cache - Couldn't find template in cache for "commons/commons-inject-css.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,006 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-inject-css_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,006 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-inject-css_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,007 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-inject-css.ftl"): Found
+DEBUG   2025-08-03 20:02:45,007 [main] freemarker.cache - Loading template for "commons/commons-inject-css.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/commons/commons-inject-css.ftl"
+DEBUG   2025-08-03 20:02:45,009 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/navbar.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,010 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/navbar_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,013 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/navbar_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,014 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/navbar.ftl"): Found
+DEBUG   2025-08-03 20:02:45,015 [main] freemarker.cache - Loading template for "spark/partials/navbar.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/navbar.ftl"
+DEBUG   2025-08-03 20:02:45,024 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/sidenav.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,025 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/sidenav_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,026 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/sidenav_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,026 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/sidenav.ftl"): Found
+DEBUG   2025-08-03 20:02:45,026 [main] freemarker.cache - Loading template for "spark/partials/sidenav.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/sidenav.ftl"
+DEBUG   2025-08-03 20:02:45,052 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/test.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,053 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/test_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,053 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/test_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,054 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/test.ftl"): Found
+DEBUG   2025-08-03 20:02:45,054 [main] freemarker.cache - Loading template for "spark/partials/test.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/test.ftl"
+DEBUG   2025-08-03 20:02:45,120 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,121 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/standard-content_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,122 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/standard-content_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,123 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/standard-content.ftl"): Found
+DEBUG   2025-08-03 20:02:45,123 [main] freemarker.cache - Loading template for "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/standard-content.ftl"
+DEBUG   2025-08-03 20:02:45,150 [main] freemarker.cache - "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:45,155 [main] freemarker.cache - "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:45,159 [main] freemarker.cache - "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:45,165 [main] freemarker.cache - "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:45,169 [main] freemarker.cache - "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:45,172 [main] freemarker.cache - "spark/partials/standard-content.ftl"("en_US", UTF-8, parsed) cached copy not yet stale; using cached.
+DEBUG   2025-08-03 20:02:45,173 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/exception.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,174 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/exception_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,175 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/exception_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,175 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/exception.ftl"): Found
+DEBUG   2025-08-03 20:02:45,176 [main] freemarker.cache - Loading template for "spark/partials/exception.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/exception.ftl"
+DEBUG   2025-08-03 20:02:45,182 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/category.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,184 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/category_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,185 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/category_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,185 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/category.ftl"): Found
+DEBUG   2025-08-03 20:02:45,185 [main] freemarker.cache - Loading template for "spark/partials/category.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/category.ftl"
+DEBUG   2025-08-03 20:02:45,187 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/device.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,198 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/device_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,199 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/device_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,200 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/device.ftl"): Found
+DEBUG   2025-08-03 20:02:45,200 [main] freemarker.cache - Loading template for "spark/partials/device.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/device.ftl"
+DEBUG   2025-08-03 20:02:45,202 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/author.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,202 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/author_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,203 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/author_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,204 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/author.ftl"): Found
+DEBUG   2025-08-03 20:02:45,204 [main] freemarker.cache - Loading template for "spark/partials/author.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/author.ftl"
+DEBUG   2025-08-03 20:02:45,206 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/log.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,206 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/log_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,208 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/log_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,208 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/log.ftl"): Found
+DEBUG   2025-08-03 20:02:45,209 [main] freemarker.cache - Loading template for "spark/partials/log.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/log.ftl"
+DEBUG   2025-08-03 20:02:45,214 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/dashboard.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,215 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/dashboard_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,216 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/dashboard_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,216 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/dashboard.ftl"): Found
+DEBUG   2025-08-03 20:02:45,217 [main] freemarker.cache - Loading template for "spark/partials/dashboard.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/dashboard.ftl"
+DEBUG   2025-08-03 20:02:45,326 [main] freemarker.cache - Couldn't find template in cache for "spark/partials/scripts.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,332 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/scripts_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,333 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/scripts_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,334 [main] freemarker.cache - TemplateLoader.findTemplateSource("spark/partials/scripts.ftl"): Found
+DEBUG   2025-08-03 20:02:45,335 [main] freemarker.cache - Loading template for "spark/partials/scripts.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/spark/partials/scripts.ftl"
+DEBUG   2025-08-03 20:02:45,337 [main] freemarker.cache - Couldn't find template in cache for "commons/commons-inject-js.ftl"("en_US", UTF-8, parsed); will try to load it.
+DEBUG   2025-08-03 20:02:45,337 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-inject-js_en_US.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,338 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-inject-js_en.ftl"): Not found
+DEBUG   2025-08-03 20:02:45,338 [main] freemarker.cache - TemplateLoader.findTemplateSource("commons/commons-inject-js.ftl"): Found
+DEBUG   2025-08-03 20:02:45,339 [main] freemarker.cache - Loading template for "commons/commons-inject-js.ftl"("en_US", UTF-8, parsed) from "jar:file:/C:/Windows/system32/config/systemprofile/.m2/repository/com/aventstack/extentreports/5.0.9/extentreports-5.0.9.jar!/com/aventstack/extentreports/templates/commons/commons-inject-js.ftl"

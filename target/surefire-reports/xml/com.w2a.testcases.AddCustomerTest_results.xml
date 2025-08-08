@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Add Customer Test"
+           tests="5"
+           failures="0"
+           errors="0"
+           skipped="1"
+           time="51.653">
+  <properties />
+  
+            <testcase name="add_Customer_test" time="0.0" classname="com.w2a.testcases.AddCustomerTest">
+          <skipped />
+    </testcase>
+  
+            <testcase name="add_Customer_test" time="13.099" classname="com.w2a.testcases.AddCustomerTest" />
+                <testcase name="add_Customer_test" time="12.818" classname="com.w2a.testcases.AddCustomerTest" />
+                <testcase name="add_Customer_test" time="12.829" classname="com.w2a.testcases.AddCustomerTest" />
+                <testcase name="add_Customer_test" time="12.906" classname="com.w2a.testcases.AddCustomerTest" />
+      
+</testsuite>

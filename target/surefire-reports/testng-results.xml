@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="5" failed="0" skipped="2">
+  <reporter-output>
+    <line>
+      <![CDATA[<br>Verification failure ::expected [Xyz] but found [abc]<br>]]>
+    </line>
+    <line>
+      <![CDATA[<a target="_blank" href='Sun_Aug_03_20_01_50_IST_2025.jpg'><img src='Sun_Aug_03_20_01_50_IST_2025.jpg' height='200' width='200'/></a>]]>
+    </line>
+    <line>
+      <![CDATA[<br>]]>
+    </line>
+    <line>
+      <![CDATA[<br>]]>
+    </line>
+    <line>
+      <![CDATA[ LOGIN TEST Succesfully  .....]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-03T20:01:50 IST" name="Data Driven Basics" finished-at="2025-08-03T20:02:44 IST" duration-ms="53569">
+    <groups>
+    </groups>
+    <test started-at="2025-08-03T20:01:50 IST" name="Bank Manager Login Test" finished-at="2025-08-03T20:01:52 IST" duration-ms="1733">
+      <class name="com.w2a.testcases.BankManeagerLoginTest1">
+        <test-method signature="bank_nmanager_login_Test1()[pri:0, instance:com.w2a.testcases.BankManeagerLoginTest1@13f95696]" started-at="2025-08-03T20:01:50 IST" name="bank_nmanager_login_Test1" finished-at="2025-08-03T20:01:52 IST" duration-ms="1629" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[<br>Verification failure ::expected [Xyz] but found [abc]<br>]]>
+            </line>
+            <line>
+              <![CDATA[<a target="_blank" href='Sun_Aug_03_20_01_50_IST_2025.jpg'><img src='Sun_Aug_03_20_01_50_IST_2025.jpg' height='200' width='200'/></a>]]>
+            </line>
+            <line>
+              <![CDATA[<br>]]>
+            </line>
+            <line>
+              <![CDATA[<br>]]>
+            </line>
+            <line>
+              <![CDATA[ LOGIN TEST Succesfully  .....]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- bank_nmanager_login_Test1 -->
+      </class> <!-- com.w2a.testcases.BankManeagerLoginTest1 -->
+    </test> <!-- Bank Manager Login Test -->
+    <test started-at="2025-08-03T20:01:52 IST" name="Add Customer Test" finished-at="2025-08-03T20:02:43 IST" duration-ms="51715">
+      <class name="com.w2a.testcases.AddCustomerTest">
+        <test-method signature="add_Customer_test(java.util.Hashtable)[pri:0, instance:com.w2a.testcases.AddCustomerTest@34cdeda2]" started-at="2025-08-03T20:01:52 IST" name="add_Customer_test" data-provider="dp" finished-at="2025-08-03T20:02:05 IST" duration-ms="13099" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{FirstName=Ram, runMode=y, Postcode=d23f, LastName=Sham, alertText=Customer added successfully}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_Customer_test -->
+        <test-method signature="add_Customer_test(java.util.Hashtable)[pri:0, instance:com.w2a.testcases.AddCustomerTest@34cdeda2]" started-at="2025-08-03T20:02:05 IST" name="add_Customer_test" data-provider="dp" finished-at="2025-08-03T20:02:18 IST" duration-ms="12829" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{FirstName=Shiv, runMode=y, Postcode=d67o, LastName=Ekat, alertText=Customer added successfully}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_Customer_test -->
+        <test-method signature="add_Customer_test(java.util.Hashtable)[pri:0, instance:com.w2a.testcases.AddCustomerTest@34cdeda2]" started-at="2025-08-03T20:02:18 IST" name="add_Customer_test" data-provider="dp" finished-at="2025-08-03T20:02:18 IST" duration-ms="1" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{FirstName=Amrut, runMode=n, Postcode=A02ud, LastName=Rai, alertText=Customer added successfully}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping the test:as RunMode is data is No]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping the test:as RunMode is data is No
+at com.w2a.testcases.AddCustomerTest.add_Customer_test(AddCustomerTest.java:28)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_Customer_test -->
+        <test-method signature="add_Customer_test(java.util.Hashtable)[pri:0, instance:com.w2a.testcases.AddCustomerTest@34cdeda2]" started-at="2025-08-03T20:02:18 IST" name="add_Customer_test" data-provider="dp" finished-at="2025-08-03T20:02:31 IST" duration-ms="12818" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{FirstName=Geeta, runMode=y, Postcode=M19SS, LastName=pai, alertText=Customer added successfully}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_Customer_test -->
+        <test-method signature="add_Customer_test(java.util.Hashtable)[pri:0, instance:com.w2a.testcases.AddCustomerTest@34cdeda2]" started-at="2025-08-03T20:02:31 IST" name="add_Customer_test" data-provider="dp" finished-at="2025-08-03T20:02:43 IST" duration-ms="12906" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{FirstName=lakhan, runMode=y, Postcode=KK33, LastName=kai, alertText=Customer added successfully}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_Customer_test -->
+      </class> <!-- com.w2a.testcases.AddCustomerTest -->
+    </test> <!-- Add Customer Test -->
+    <test started-at="2025-08-03T20:02:44 IST" name="Open Account Test" finished-at="2025-08-03T20:02:44 IST" duration-ms="13">
+      <class name="com.w2a.base.TestBase">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.w2a.base.TestBase@1ecee32c]" started-at="2025-08-03T20:01:43 IST" name="setUp" finished-at="2025-08-03T20:01:50 IST" duration-ms="6611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.w2a.base.TestBase@1ecee32c]" started-at="2025-08-03T20:02:44 IST" name="tearDown" finished-at="2025-08-03T20:02:45 IST" duration-ms="1323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.w2a.base.TestBase -->
+      <class name="com.w2a.testcases.OpenAccountTest">
+        <test-method signature="open_account_test(java.util.Hashtable)[pri:0, instance:com.w2a.testcases.OpenAccountTest@4372b9b6]" started-at="2025-08-03T20:02:44 IST" name="open_account_test" data-provider="dp" finished-at="2025-08-03T20:02:44 IST" duration-ms="3" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{currency=Rupee, Customer=Ram Sham}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping the test: OPENACCOUNTTEST as Runmode is NO]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping the test: OPENACCOUNTTEST as Runmode is NO
+at com.w2a.testcases.OpenAccountTest.open_account_test(OpenAccountTest.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open_account_test -->
+      </class> <!-- com.w2a.testcases.OpenAccountTest -->
+    </test> <!-- Open Account Test -->
+  </suite> <!-- Data Driven Basics -->
+</testng-results>

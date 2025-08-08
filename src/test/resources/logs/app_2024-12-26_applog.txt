@@ -1,0 +1,13 @@
+DEBUG   2024-12-26 19:18:38,099 [main] com.w2a.base.TestBase - Config File Loaded
+INFO    2024-12-26 19:18:38,100 [main] com.w2a.base.TestBase - Info log example
+TRACE   2024-12-26 19:18:38,100 [main] com.w2a.base.TestBase - Trace log example
+WARN    2024-12-26 19:18:38,100 [main] com.w2a.base.TestBase - Warning log example
+ERROR   2024-12-26 19:18:38,100 [main] com.w2a.base.TestBase - Error log example
+FATAL   2024-12-26 19:18:38,100 [main] com.w2a.base.TestBase - Fatal log example
+DEBUG   2024-12-26 19:18:38,101 [main] com.w2a.base.TestBase - Config File Loaded
+DEBUG   2024-12-26 19:18:38,101 [main] com.w2a.base.TestBase - OR File Loaded
+DEBUG   2024-12-26 19:18:42,278 [main] com.w2a.base.TestBase - Chrome Launched
+DEBUG   2024-12-26 19:18:43,103 [main] com.w2a.base.TestBase - Navigated To::https://www.way2automation.com/angularjs-protractor/banking/#/login
+DEBUG   2024-12-26 19:18:43,276 [main] com.w2a.base.TestBase - Inside LOGIN TEST .....
+DEBUG   2024-12-26 19:18:43,445 [main] com.w2a.base.TestBase -  LOGIN TEST Succesfully  .....
+DEBUG   2024-12-26 19:18:43,937 [main] com.w2a.base.TestBase - TEST Execution Completed.....
